@@ -3,5 +3,5 @@ Together with Emma, I have done some research about different dating sites. We d
 
 ## Research
 To read more about our research, please have a look:
-[Go to my research part 1](https://github.com/Plous01/ProjectTech/blob/master/PDF/CA.UA.UJ.v3.pdf). 
-[Go to my research part 2](https://github.com/Plous01/ProjectTech/blob/master/PDF/Research.datingsite.pdf)
+* [Go to my research part 1](https://github.com/Plous01/ProjectTech/blob/master/PDF/CA.UA.UJ.v3.pdf)
+* [Go to my research part 2](https://github.com/Plous01/ProjectTech/blob/master/PDF/Research.datingsite.pdf)
