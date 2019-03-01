@@ -1,6 +1,6 @@
 ## Aanpak
-Samen met Emma heb ik onderzoek gedaan naar verschillende datingsites. Wij hebben er voor gekozen om te kijken naar **Tinder**, **Lexa**, **Happn**, **Pepper** en **Parship**. 
+Together with Emma, I have done some research about different dating sites. We decided to have a closer look at **Tinder**, **Lexa**, **Happn**, **Pepper**, and **Parship**. 
 
 ## Het onderzoek
-Om mijn onderzoek te bekijken kun je klikken op de volgende link: 
-[Referentie naar mijn onderzoek](https://github.com/Plous01/ProjectTech/blob/master/PDF/CA.UA.UJ.v3.pdf)
+To read more about our research, please have a look:
+[Go to my research](https://github.com/Plous01/ProjectTech/blob/master/PDF/CA.UA.UJ.v3.pdf)
