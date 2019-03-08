@@ -7,4 +7,3 @@ To read more about our research, please have a look:
 * [Go to my research part 2](https://github.com/Plous01/ProjectTech/blob/master/PDF/Research.datingsite.pdf)
 
 
-[Research part 1](Documents/CMDJaar2/Blok3/ProjectTech/Lesson1/CA.UA.UJ.v3.pdf "CA.UA.UJ.V3 PDF")
