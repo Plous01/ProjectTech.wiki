@@ -8,7 +8,7 @@ I wrote some general job stories and functionalities. If you want a PDF.
 
 Hieronder zijn een aantal job stories te zien die betrekking hebben op een datingsite. 
 
-De doelgroep: sportieve studenten
+De doelgroep: sportieve studenten (triatleten)
 
 ### **Job Story 1**
 “Wanneer ik ‘s avonds alle tijd heb om uitgebreid mijn profiel samen te stellen, wil ik op een makkelijke maar toch redelijk snelle manier mijn eigen profiel samenstellen, zodat ik hopelijk gelinkt kan worden met sportieve mensen”. 
