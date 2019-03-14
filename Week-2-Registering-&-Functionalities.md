@@ -18,7 +18,7 @@ Hieronder zijn een aantal job stories te zien die betrekking hebben op een datin
 
 ### **Job Story 3**
 
-"Wanneer ik een profiel tegen kom van iemand waar ik graag meer over te weten zou willen komen, wil ik op een toegankelijke manier in contact kunnen komen zonder ongemakkelijke tekstberichten, zodat ik erachter kan komen of de interesse wederzijds is."
+"Wanneer ik op de datingsite aan het zoeken ben naar dates, wil ik op een makkelijke manier studenten kunnen filteren die dezelfde sport beoefenen zoals ik, zodat we wellicht samen een keer kunnen trainen als de interesse wederzijds is."
 
 ### **Job Story 4**
 
