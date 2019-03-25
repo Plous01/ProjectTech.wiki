@@ -206,4 +206,46 @@ Gebruikte bron: parship.nl
 |**Motivatie**| Verdrietig, want de gebruiker heeft geen date; De gebruiker besluit zich aan te melden bij een datingssite.| De gebruiker komt een hoop leuke mensen tegen; De gebruiker heeft een match. Ze beginnen met chatten.|De gebruikers beginnen elkaar leuk te vinden. Ze besluiten af te spreken.|Na een aantal afspraakjes zijn de twee gebruikers helemaal verliefd.
 |**Omgevingsfactoren**| Zowel thuis als onderweg zijn reclames van datingsites te zien. Indien de gebruiker zich in een wifi-zone bevindt, kan hij/zij een kijkje nemen op de datingsite/datingapplicatie.|Als de gebruiker even alle tijd heeft, kan hij of zij de laptop erbij pakken en rustig rondkijken op de datingsite naar mogelijke matches. De avond zal hiervoor een geschikt moment zijn, aangezien de meeste gebruikers overdag werken.|Elkaar berichten sturen kan de hele dag door, waar de gebruiker zich ook bevindt.  Hiervoor is wel internet of wifi nodig.|Wanneer gebruikers besluiten om af te spreken, zullen ze waarschijnlijk een gezamelijk punt kiezen waar ze elkaar kunnen zien. Hiervoor zal voornamelijk de telefoon worden gebruikt.
 
+# Moodboard
+Hieronder is een moodboard te zien om een sfeerimpressie te krijgen. 
+
+[Mijn moodboard](https://github.com/Plous01/ProjectTech/blob/master/PDF/Moodboard.pdf)
+
+
 # Conclusie
+Voor dit onderzoek heb ik vijf grote datingsites onderzocht. 
+* Tinder
+* Lexa
+* Happn
+* Pepper
+* Parship
+
+Wat bij de meeste datingsites centraal staat is het matchingsproces. Er zijn speciale, goed uitgedachte algoritmes die ervoor gaan proberen te zorgen dat je gematched wordt met iemand die goed bij je past. 
+
+Wat mij gelijk opviel was dat tinder en happn eigenlijk erg onbetrouwbaar zijn. De profielen worden bijvoorbeeld niet handmatig gecontroleerd. Daarom ben ik verder gaan kijken naar Lexa, Pepper en Parship (dat zijn bovendien populaire Nederlandse datingsites).
+
+Ik heb ervoor gekozen om Pepper verder te bekijken. Pepper is bij velen nog onbekend maar in Nederland al uitgegroeid tot een vaste speler op de markt van het online daten. De fris ogende, hippe en visueel erg aantrekkelijke datingsite gooit over een andere boeg, en dat loont. Daarom blinkt Pepper uit in zijn gebruikerservaring, ze weten wat leden willen, en vooral hoe ze beter kunnen scoren dan de andere datingsites. Ze scoren dan ook een mooie 8.2. (bron: https://www.top10bestedatingsites.nl/reviews/pepper)
+
+## Pepper
+
+### Doelgroep
+De doelgroep van Pepper is ongeveer tussen de 20-45. Ik heb ervoor gekozen om als doelgroep sportieve studenten te kiezen. 
+
+### Registreren
+Om te kijken hoe makkelijk registreren is, heb ik een nepaccount aangemaakt. Een account aanmaken is eenvoudig en gaat redelijk snel. Zoals verwacht werden er wat basisvragen gesteld. Je krijg je matches te zien op basis van je zoekcriteria en via een persoonlijkheidstest. Hoe beter en vollediger je je profiel invult, des te beter je scoort bij andere leden. 
+
+### Gebruiksgemak
+Pepper werkt met afbeeldingen. Zo kun je in een oogopslag zien wat de interesses zijn van andere mensen. Navigeren gaat erg makkelijk. Je kunt naar de homepagina, je profiel, matches, zoeken en inbox. Als 'full member' heb je uiteraard nog meer opties. 
+
+Pepper kan gebruikt worden zowel op de computer als op tablet als op telefoon, omdat ze een applicatie hebben. De flow van de site is snel duidelijk.
+
+### Veiligheid
+Pepper heeft een kwaliteitskeurmerk van 'Thuiswinkel Waarborg' en is gescreend door het 'Keurmerk Veilig Daten'. Daardoor kun je er zeker van zijn dat je persoonlijke gegevens veilig en beschermd. Daarnaast zijn er strenge controles bij elke nieuwe gebruiker, om zeker te weten dat een gebruiker echt (en actief) is. 
+
+Daarnaast geeft Pepper op haar website veel tips als het komt op veiligheid. Zeker voor nieuwe gebruikers is dit erg handig. 
+
+### Mogelijkheden
+In tegenstelling tot vele datingsites hoef je op Pepper geen uitgebreide tekst over jezelf te schrijven. Je kiest gewoon vijf foto's die je gaat uploaden. Daarnaast kun je ook een zogenaamd 'interview' met jezelf houden. Je krijg verschillende vragen voorgeschoteld die je moet beantwoorden. De vragen en antwoorden worden op jouw profiel getoond. 'Too long didn't read' wordt op deze manier voorkomen. 
+
+### Prijzen
+Je kunt gratis gebruikmaken van Pepper. Echter, dan heb je wel beperkte toegang. Je kunt er dus voor kiezen om een abonnement te nemen. Je kunt hier kiezen tussen 1 maand (€25/maand), 3 maanden (€22,50/maand), 6 maanden (€9,95/maand) of 12 maanden (€8,50/maand).
