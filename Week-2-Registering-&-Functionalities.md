@@ -18,9 +18,9 @@ Wist je dat..
 * Entrepeneurs met interesse in technologie.
 
 ## Concerns
-* Bang zijn dat het device 'besmet' raakt met mallware of spyware (etc.)
-* Iemand ontmoeten die foute bedoelingen heeft
-* Persoonlijke data die verspreid wordt
+* Bang zijn dat het device 'besmet' raakt met mallware of spyware (etc.).
+* Iemand ontmoeten die foute bedoelingen heeft.
+* Persoonlijke data die verspreid wordt.
 
 ## Insights
 * **Dezelfde interesses** en het uiterlijk spelen de grootste rol bij online daten.
