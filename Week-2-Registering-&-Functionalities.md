@@ -35,8 +35,6 @@ I wrote some general job stories and functionalities. If you want a PDF.
 
 [Go to my Job Stories](https://github.com/Plous01/ProjectTech/blob/master/PDF/JobStories.Sitemap.Screenflow.v1.pdf )
 
-# Job Stories
-
 Hieronder zijn een aantal job stories te zien die betrekking hebben op een datingsite. De doelgroep waarvoor ik gekozen heb zijn sportieve studenten.
 
 ### **Job Story 1**
