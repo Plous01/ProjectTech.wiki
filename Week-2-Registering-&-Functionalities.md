@@ -27,7 +27,7 @@ Wist je dat..
 * Er wordt meer tijd besteed aan het kijken naar foto's dan tekst.
 
 ## Infographic online dating
-![Infographic online daten](/infodating.jpg)
+![Infographic online daten](https://thumbnails-visually.netdna-ssl.com/online-dating-facts_54eb5ae9f0ffa_w1500.jpg)
 
 # Job Stories
 
