@@ -7,7 +7,7 @@
 
 ## Summary
 
-I spend a lot of time watching tutorials on youtube to gain a better understanding. For me, there is still a lot of work to do. I started working on my static site web.
+I spend a lot of time watching tutorials on youtube to gain a better understanding. For me, there is still a lot of work to do. I started working on my static website.
 
 # Content
 
