@@ -249,3 +249,11 @@ In tegenstelling tot vele datingsites hoef je op Pepper geen uitgebreide tekst o
 
 ### Prijzen
 Je kunt gratis gebruikmaken van Pepper. Echter, dan heb je wel beperkte toegang. Je kunt er dus voor kiezen om een abonnement te nemen. Je kunt hier kiezen tussen 1 maand (€25/maand), 3 maanden (€22,50/maand), 6 maanden (€9,95/maand) of 12 maanden (€8,50/maand).
+
+# Bronvermelding
+Gebruikte bronnen:
+* https://tinder.com/?lang=nl
+* https://www.lexa.nl/unlogged/landing/bn/?mtcmk=728260&tckvs=190220120543513576&tckka=190325170515481173&ktid=0&klid=6891&gclid=CjwKCAjw-OHkBRBkEiwAoOZql8YZigxKWWsr_KZ0slhf7wLYn3ox6YiFJ7GvumlcWfYsM0gAyMWrMxoCGrQQAvD_BwE
+* https://www.happn.com/en/
+* https://www.pepper.nl
+* https://www.parship.nl/?pscode=01_500_32500_0490_0005_0531_empty_AF%28EN%29QR3J0XEZXQRVEOYN0boFURtZlcXVGM2EVQQR1dhVlVtVjYZN2Z0Y1TZVkWRJnU5hXbZhHaCFHNZ5WbZ1kWx80XKNDbxp1TvF0dpV0aCJlQrh0TtcnaBN0S3p2Q9QWasN2ZID_GV1553529976.5423254.eb9338f6-4f17-11e9-a01c-00155d50a602ID&cj=YToyOntzOjI6ImlkIjtzOjM4OiJjajliN2M2YTA0LTM0ZmYtMTFlOS1iZmQ4LTAwMTU1ZDUwZTIyZCI7czo2OiJleHBpcmUiO2k6MTYxNjYwMTk3Njt9
