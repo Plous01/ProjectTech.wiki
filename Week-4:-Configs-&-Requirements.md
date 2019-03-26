@@ -83,7 +83,7 @@ Some extentions that I like:
 Feedback
 * "Your interface still looks a bit basic, maybe you can add some style."
 * "Some pages are not linked, so you should link them".
-* Because you miss some pages, it's a litte difficult to understand the flow of you website."
+* Because you miss some pages, it's a little difficult to understand the flow of you website."
 
 
 
