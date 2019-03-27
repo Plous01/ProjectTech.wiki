@@ -1,1 +1,1 @@
-.
+Catch up on the assignments from the previous two weeks. Make sure you've done your usability tests, split up your Job Story into a requirements list, implemented your configs, customized your editor and code reviewed the repository of other students
