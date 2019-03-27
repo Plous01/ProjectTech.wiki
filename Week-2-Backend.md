@@ -102,8 +102,29 @@ EJS has a lot of options and features, for example:
 
 Handlebars and ejs are the most downloaded template engines (Handlebar has more than 7 million weekly downloads). Nevertheless, I have chosen to use Pug as my template engine because according to some websites like slant.co ('What are the best JavaScript templating engines?') Pug is the best template engine. I thought it would be easier because Pug has no 'complicated characters'. Pug is really sensitive for whitespace, so it's sometimes a little difficult to see where an error comes from. 
 
+# Express
+Express is a minimal and flexible Node.js web application framework that provides a robust set of features to develop web and mobile applications. It facilitates the rapid development of Node based Web applications. Following are some of the core features of Express framework:
+* Allows to set up middlewares to respond to HTTP Requests.
+* Defines a routing table which is used to perform different actions based on HTTP Method and URL.
+* Allows to dynamically render HTML Pages based on passing arguments to templates.
+
+## Request and response
+
+Express application uses a callback function whose parameters are request and response objects.
+* Request Object − The request object represents the HTTP request and has properties for the request query string, parameters, body, HTTP headers, and so on.
+* Response Object − The response object represents the HTTP response that an Express app sends when it gets an HTTP request.
+
+You can print req and res objects which provide a lot of information related to HTTP request and response including cookies, sessions, URL, etc.
+
+## Routing
+
+Routing refers to determining how an application responds to a client request to a particular endpoint, which is a URI (or path) and a specific HTTP request method (GET, POST, and so on)
 
 # Resources
+
+[Express information](https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm)
+
+[Node framework tutorial](https://www.tutorialspoint.com/nodejs/nodejs_express_framework.htm)
 
 [Basic routing](https://expressjs.com/en/starter/basic-routing.html)
 
