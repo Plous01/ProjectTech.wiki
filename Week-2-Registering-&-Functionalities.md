@@ -62,6 +62,7 @@ Op basis van mijn job story kan ik een aantal functionaliteiten benoemen:
 * Een filter op sport
 * Een matches pagina
 * Een profiel detail pagina
+* Validatie op het formulier
 
 # Relevant pages of my feature
 The most important functionalities of my feature:
