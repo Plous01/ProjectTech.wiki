@@ -5,8 +5,11 @@ We asked three students to take a look at our website.
 Questions
 
 **1. What are your first impressions about the site?Does it look like a datingsite?**
+
 **2. What are your expectations from the datingsite?**
+
 **3. Do the functionalities meet a basic datingsite standards**
+
 **4. What is still missing in the site?**
 
 
