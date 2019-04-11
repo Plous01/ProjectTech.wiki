@@ -100,25 +100,29 @@ Muaah, like you can create an account, login with it and also have a live search
 
 ## Person 2  
 
+Person 1  
 Name: Laura 
 Age: 22  
 
-1. **What are your first impressions about the site? Does it look like a datingsite?**
+**What are your first impressions about the site? Does it look like a datingsite?**
 The landingpage has a very soft look and feel. Also it has a direct call to action. Almost 1 action per screen.  
 The overall styling on the website can still be improved and you can still be consistent with the buttons the page. For example the buttons, input fields. On some places the text is not very visible and this can causes irritations for your users.
 The live search feauture is something very cool and handy to have on a datingsite. Also because it looks very cool and attracts your users.
 
-2. **What are your expectations from the datingsite?**
-To find the right match, and date with him/her. On this site, you can find search for person who have the same sporting interests
+**What are your expectations from the datingsite?**
+To find the right match, and date with him/her. On this site, you can find search for person who have the same sporting interests. Also I would expect to see someone's profile and like/dislike it afterwards.
 
 
-3. **Do the functionalities meet a basic datingssite standards**
-Muaah, like you can create an account, login with it and also have a live search feature in it. The features that the site at the moment has, work fine but there is room for great improvement. Like creating an chat system or like system which tinder uses.
+**Do the functionalities meet a basic datingssite standards**
+- The filter functionality works fine from which you can find a date based on similar sporting interests
+- The edit functionality works also as it should be.
+- The live search is a cool feature to have. Specifically on a datingsite, where you can have thousands of users.
 
-4. **What is still missing in the site?**
-- The chatting functionality
-- Liking/swipe functionality
-
+**What is still missing in the site?**
+- You can't see the photo you uploaded
+- Liking someone's profile is still missing
+- Being able to interact and make contact on the site with someone is still missing
+- The site does not has a consistent stylings
 
 - Besloten de volgende functionaliteiten toe te voegen: gegevens controleren bij het inloggen/aanmelden, live search om te matchen met gewenste sport interesses, je profiel kunnen beheren, een foto kunnen uploaden. Het moet meer kleurrijk, minder saai 
 
