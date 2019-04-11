@@ -90,6 +90,12 @@ After the first usability tests, we decided to create a MOSCOW requirements list
 **Could have**: live search
 **Would have**: chat system, liking system
 
+
+
+### Conclusion
+The first usability tests have been very helpful. We got feedback to improve the basic functionality of the website for example you could create an account but never edit your profile back. Also, on a dating site, people expected to upload their own photo while creating an account. There were some other couple of insights we got out from the usability tests. These are a live search functionality, chatting system and a liking based system.
+All these insights were quite helpful and these are functions we could really look at to improve the whole environment of our dating site. But because of the time we had, we decided to use the MOSCOW method to prioritize the improving functionalities.
+
 # **Second Usability test (after adding new features)**
 
 ## Person 1  
@@ -139,10 +145,36 @@ To find the right match, and date with him/her. On this site, you can find searc
 - You can't see the photo you uploaded
 - Liking someone's profile is still missing
 - Being able to interact and make contact on the site with someone is still missing
-- The site does not has a consistent stylings
+- The site does not has a consistent stylings applied
 
-- Besloten de volgende functionaliteiten toe te voegen: gegevens controleren bij het inloggen/aanmelden, live search om te matchen met gewenste sport interesses, je profiel kunnen beheren, een foto kunnen uploaden. Het moet meer kleurrijk, minder saai 
+## Person 2  
 
+**Name: Tom**  
+**Age: 22**  
+
+**1. What are your first impressions about the site? Does it look like a datingsite?**  
+The first look of the website has a decent look and feel. But as you browse through the site, the styling does not remain consistent. Think of, the buttons being used and the colors being used.  
+Also the datingsite does not look very colorful, and also there are not a lot of colors used on the site. You would expect a datingsite to be colorful.
+
+**2. What are your expectations from the datingsite?**  
+When I'm on a datingsite, I want to date someone and look for his/her likes and dislikes. 
+
+
+**3. Do the functionalities meet a basic datingsite standards**
+
+- Yes, the functionality there is, works fine and without any bugs!
+
+**4. What is still missing in the site?**
+
+- Consistent styling is missing
+- No chatting system 
+- No like functionality
+
+
+
+### Conclusion
+After the second usability test, we still got insights that would make our dating site better. However, we also got some surprising answers like the the live search feature was very much liked by all the testers. Other than we still got a lot of recommendations to improve the styling through out the website and be consistent with it. 
+Other feedback we received is about the photo uploading feature. A user can upload a feature but does not see that ever back. That is also something we can improve and add to the website. 
 
 
 
