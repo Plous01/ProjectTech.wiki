@@ -14,7 +14,7 @@ There a some reasons why we chose to work on this repository:
 * Learn how to work on the same project on Github.
 * Create consistent code, learn how to code.
 
-##Points of improvement
+## Points of improvement
 
 * Be more critical about each others code
 * Give more feedback
@@ -37,7 +37,7 @@ To do:
 * Gebruik van welke Linter 
 * Afspraken binnen het team (wanneer pull request --> 2 mensen reviewen en dan mergen)
 
-Learning moments
+## Learning moments
 * `NPM RUN START` did work, but not all functionalities worked.
 * We had some contact with Rijk, so we learned to solve some problems.
 * When we wanted to merge some functionalities into the development branch, we had a lot of conflict. It took some time to solve this.
