@@ -3,10 +3,10 @@
 We asked three students to take a look at our website. 
 
 Questions
-1. **What are your first impressions about the site?Does it look like a datingsite?**
-2. **What are your expectations from the datingsite?**
-3. **Do the functionalities meet a basic datingssite standards**
-4. **What is still missing in the site?**
+**1. What are your first impressions about the site?Does it look like a datingsite?**
+**2. What are your expectations from the datingsite?**
+**3. Do the functionalities meet a basic datingsite standards**
+**4. What is still missing in the site?**
 
 
 Person 1
@@ -14,7 +14,7 @@ Person 1
 **Naam: Peter**  
 **Leeftijd: 22**
 
-1. **What are your first impressions about the site?Does it look like a datingsite?**
+1. **What are your first impressions about the site? Does it look like a datingsite?**
 The homepage(landingspage) of the website has some feeling of a datingsite because of the background you have. The login page and register page look way too sad and don't reflect a datingsite environment. 
 
 2. **What are your expectations from the datingsite?**
@@ -37,7 +37,7 @@ Person 2
 **Name: Eva**    
 **Age: 18**  
   
-1. **What are your first impressions about the site?Does it look like a datingsite?**
+1. **What are your first impressions about the site? Does it look like a datingsite?**
 Looks good! Nice homepage! The homepage definitely looks like a datingsite. The background is very relevant. The register page and the login page look a bit basic and boring. You could make it more colorful, for example. Also, the homepage looks nice, it works fine, but it is also a little lifeless.
 
 2. **What are your expectations from the datingsite?**
@@ -46,8 +46,7 @@ I know some popular datingsites, but I only used Tinder some months ago. I expec
 3. **Do the functionalities meet a basic datingssite standards**
 If I am not mistaken, you now have four working functionalities: register, login, filter and logout. All the functionalities work, but they are still very fundamental. 
 
-4. 
-**What is still missing in the site?**
+4. **What is still missing in the site?**
 When I try to register someone, I can still create an account even when I didn’t fill in everything. You could add some validation to check whether the form is completed or not. At the moment, I can’t upload a photo, and I think that is one of the most important things that a datingsite should have. Also, the register page is the only page where I can control my personal information, there isn’t an edit profile page. If i were you, I would add that 
 
 
