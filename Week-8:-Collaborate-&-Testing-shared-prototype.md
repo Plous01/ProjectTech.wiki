@@ -1,34 +1,35 @@
-Waarom deze repo gekozen?
-* Pug leren, en Paulien had het in pug gedaan en de rest met EJS
-* Basisfunctionaliteit zat erin
-* Gebruik van ES6 met arrow functions, consistenter met code
-* 
+# Why we chose this repository
 
-Hoofddoelen:
-* Basisfunctionaliteiten werkend krijgen (zoals inloggen, registreren, filteren)
-* Toevoegen van nieuwe functionaliteiten op basis van de usability test resultaten
-* Leren te deployen
-* Leren hoe je met een team samenwerkt op github
-* Code consistent houden
-* 
-* Het project halen:)
+There a some reasons why we chose to work on this repository:
+* To learn Pug. I made my project with the template engine 'Pug'. My team members worked with EJS, but they wanted to learn more about Pug. 
+* Amor had some basic functionalities that actually worked, so we wanted to build on top of that.
+* I used ES6 with arrow functions, so the code was more consistent.
+* A good starting point to add some features.
 
-Verbeterpunten:
-* Kritischer naar elkaars code kijken
-* Open staan voor feedback
-* Beter communiceren en meer vragen stellen
-* Elkaar helpen
-* Betere taakverdeling
-* Meer commits
-* Code netter (gebruik maken van meerdere bestanden) en efficiënter 
-* Upload foto werk niet zoals het zou moeten
+## Main goals
 
-Gewenste resultaat:
-* Code netter
-* Styling (frontend) beter
-* Meer onderzoek naar doelgroep + wireframes
-* Niet alle features zijn uitgewerkt 
-* De functies die we nu hebben konden we uitbreiden
+* Work on the basic functionalities and ensure it works good.
+* Add new features based on the results of the usability test.
+* Learn how to deploy.
+* Learn how to work on the same project on Github.
+* Create consistent code, learn how to code.
+
+##Points of improvement
+
+* Be more critical about each others code
+* Give more feedback
+* Communicate better and ask more questions
+* Help each other 
+* A better devision of labor
+* More commits
+* Beautify code and use more efficient code (use more files)
+* Not every feature works perfectly (for example, the upload photo, where did the photo go?) 
+
+## End goals:
+* Cleaner code
+* Better styling
+* More research about the target group + wireframes
+* We didn't have the time to work out all features that we wanted
 * Schema validation
 
 To do:
@@ -36,12 +37,9 @@ To do:
 * Gebruik van welke Linter 
 * Afspraken binnen het team (wanneer pull request --> 2 mensen reviewen en dan mergen)
 
-
-
-Leermomenten
-* NPM run start deed het wel, maar niet alle functionaliteiten werkten goed
-* Veel contact met Rijk gehad, waardoor veel nieuwe dingen gebruikt
-* Merge conflicts, waarbij we hulp hebben gezocht bij klasgenoten
-* Nieuwe functionaliteit implementeren (zoals express validator, update van profiel, file validation)
-* Pug template leren
-* 
+Learning moments
+* `NPM RUN START` did work, but not all functionalities worked.
+* We had some contact with Rijk, so we learned to solve some problems.
+* When we wanted to merge some functionalities into the development branch, we had a lot of conflict. It took some time to solve this.
+* When we didn't know how to solve a problem, we asked some other project tech student for help.
+* Implement new functionalities (for example, express validator, update profile, file validation)
