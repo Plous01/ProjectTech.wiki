@@ -10,7 +10,7 @@ Persoon 1
 **Naam: Peter**  
 **Leeftijd: 22**
 
-**-What are your first impressions about the site?Does it look like a datingsite?**
+**What are your first impressions about the site?Does it look like a datingsite?**
 The homepage(landingspage) of the website has some feeling of a datingsite because of the background you have. The login page and register page look way too sad and don't reflect a datingsite environment. 
 
 **What are your expectations from the datingsite?**
@@ -27,6 +27,32 @@ The amor site does not has the coolest style attributes but it does has some bas
 - Being able to like someone on the site.
 - Editing your profile information.
 - A share button, from which you can share someone profile with a friend.
+
+
+Person 2  
+**Name: Eva**    
+**Age: 18**  
+  
+**What are your first impressions about the site?Does it look like a datingsite?**
+
+**What are your expectations from the datingsite?**
+
+**Do the functionalities meet a basic datingssite standards**
+
+**What is still missing in the site?**
+
+
+Person 3
+**Name: Jan**  
+**Age: 21**  
+
+**What are your first impressions about the site?Does it look like a datingsite?**
+
+**What are your expectations from the datingsite?**
+
+**Do the functionalities meet a basic datingssite standards**
+
+**What is still missing in the site?**
 
 
 After the usability tests, we decided to create a MOSCOW requirements list
