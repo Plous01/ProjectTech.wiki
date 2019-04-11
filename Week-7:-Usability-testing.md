@@ -1,4 +1,4 @@
-** First Usability test **
+**First Usability test**
 - Wat is je eerste indruk? Ziet het eruit als een datingsite?
 - Wat zijn je verwachtingen van de datingsite?
 - Werken de functionaliteiten naar behoren?
@@ -6,21 +6,22 @@
 
 
 Persoon 1
-** Naam: Peter **
-** Leeftijd: 22 **
+
+**Naam: Peter**  
+**Leeftijd: 22**
 
 **-What are your first impressions about the site?Does it look like a datingsite?**
-The homepage(landingspage) of the website has some feeling of a datingsite because of the background you have. THe login page and register page look way too sad and don't reflect a datingsite environment. 
+The homepage(landingspage) of the website has some feeling of a datingsite because of the background you have. The login page and register page look way too sad and don't reflect a datingsite environment. 
 
-** What are your expectations from the datingsite? **
+**What are your expectations from the datingsite?**
 - Finding and getting a date with someone I like
 - To be able to view the interests of different people available on the datingsite
 - Basic functionlity like creating new account and editing your profile. 
 
-** Do the functionalities meet a basic datingssite standards **
+**Do the functionalities meet a basic datingssite standards**
 The amor site does not has the coolest style attributes but it does has some basic functionality like creating an account and logging in. Although, there are some features you could still work on like being able to ** add a photo ** to your profile and also being able to edit your profile.
 
-** What is still missing in the site? **
+**What is still missing in the site?**
 - The look and feel of a datingsite.
 - Being able to chat with other users.
 - Being able to like someone on the site.
