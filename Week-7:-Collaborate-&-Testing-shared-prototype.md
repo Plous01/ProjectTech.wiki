@@ -11,3 +11,5 @@ Gewenste resultaat:
 * Meer onderzoek naar doelgroep + wireframes
 * Niet alle features zijn uitgewerkt 
 * De functies die we nu hebben konden we uitbreiden
+
+
