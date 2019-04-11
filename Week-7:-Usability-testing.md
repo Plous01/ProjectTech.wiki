@@ -2,7 +2,7 @@
 
 We asked three students to take a look at our website. 
 
-Questions
+## Questions
 
 **1. What are your first impressions about the site?Does it look like a datingsite?**
 
@@ -13,7 +13,7 @@ Questions
 **4. What is still missing in the site?**
 
 
-Person 1
+## Person 1
 
 **Naam: Peter**  
 **Leeftijd: 22**
@@ -37,7 +37,8 @@ The amor site does not has the coolest style attributes but it does has some bas
 - A share button, from which you can share someones profile with a friend.
 
 
-Person 2  
+## Person 2
+  
 **Name: Eva**    
 **Age: 18**  
   
@@ -54,7 +55,7 @@ If I am not mistaken, you now have four working functionalities: register, login
 When I try to register someone, I can still create an account even when I didn’t fill in everything. You could add some validation to check whether the form is completed or not. At the moment, I can’t upload a photo, and I think that is one of the most important things that a datingsite should have. Also, the register page is the only page where I can control my personal information, there isn’t an edit profile page. If i were you, I would add that 
 
 
-Person 3
+## Person 3
 **Name: Jan**  
 **Age: 21**  
 
@@ -70,7 +71,6 @@ I can register myself, login, filter on sports and logout. Very basic, but they 
 4. **What is still missing in the site?**
 Uploading a photo is a must! It’s very important that you can see how someone looks. Furthermore, you could add a like button, a chat button, a share button. 
 
-
 After the first usability tests, we decided to create a MOSCOW requirements list
 **Must have**: Editing your profile, adding a photo
 **Should have**: Look and feel (CSS)
@@ -81,7 +81,7 @@ After the first usability tests, we decided to create a MOSCOW requirements list
 
 Tom, Iris, Laura
 
-Person 1  
+## Person 1  
 Name: Iris  
 Age: 18  
 
@@ -98,7 +98,8 @@ Muaah, like you can create an account, login with it and also have a live search
 - The chatting functionality
 - Liking/swipe functionality
 
-Person 1  
+## Person 2  
+
 Name: Laura 
 Age: 22  
 
