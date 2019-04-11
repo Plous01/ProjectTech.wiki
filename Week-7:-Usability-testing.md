@@ -18,18 +18,22 @@ We asked three students to take a look at our website.
 **Naam: Peter**  
 **Leeftijd: 22**
 
-1. **What are your first impressions about the site? Does it look like a datingsite?**
+**1. What are your first impressions about the site? Does it look like a datingsite?**
+
 The homepage(landingspage) of the website has some feeling of a datingsite because of the background you have. The login page and register page look way too sad and don't reflect a datingsite environment. 
 
-2. **What are your expectations from the datingsite?**
+**2. What are your expectations from the datingsite?**
+
 - Finding and getting a date with someone I like
 - To be able to view the interests of different people available on the datingsite
 - Basic functionlity like creating new account and editing your profile. 
 
-3. **Do the functionalities meet a basic datingssite standards**
+**3. Do the functionalities meet a basic datingsite standards**
+
 The amor site does not has the coolest style attributes but it does has some basic functionality like creating an account and logging in. Although, there are some features you could still work on like being able to ** add a photo ** to your profile and also being able to edit your profile.
 
-4. **What is still missing in the site?**
+**4. What is still missing in the site?**
+
 - The look and feel of a datingsite.
 - Being able to chat with other users.
 - Being able to like someone on the site.
@@ -42,33 +46,42 @@ The amor site does not has the coolest style attributes but it does has some bas
 **Name: Eva**    
 **Age: 18**  
   
-1. **What are your first impressions about the site? Does it look like a datingsite?**
+**1. What are your first impressions about the site? Does it look like a datingsite?**
+
 Looks good! Nice homepage! The homepage definitely looks like a datingsite. The background is very relevant. The register page and the login page look a bit basic and boring. You could make it more colorful, for example. Also, the homepage looks nice, it works fine, but it is also a little lifeless.
 
-2. **What are your expectations from the datingsite?**
+**2. What are your expectations from the datingsite?**
+
 I know some popular datingsites, but I only used Tinder some months ago. I expect some basic functionalities like making a profile, uploading a (or some) photos, looking for matches, being able to edit my profile en sending a message to some persons that I am interested in. 
 
-3. **Do the functionalities meet a basic datingssite standards**
+**3. Do the functionalities meet a basic datingssite standards**
+
 If I am not mistaken, you now have four working functionalities: register, login, filter and logout. All the functionalities work, but they are still very fundamental. 
 
-4. **What is still missing in the site?**
+**4. What is still missing in the site?**
+
 When I try to register someone, I can still create an account even when I didn’t fill in everything. You could add some validation to check whether the form is completed or not. At the moment, I can’t upload a photo, and I think that is one of the most important things that a datingsite should have. Also, the register page is the only page where I can control my personal information, there isn’t an edit profile page. If i were you, I would add that 
 
 
 ## Person 3
+
 **Name: Jan**  
 **Age: 21**  
 
 1. **What are your first impressions about the site?Does it look like a datingsite?**
+
 The homepage gives me the feeling of a datingsite, but when I log in, I am a little disappointed by the styling. The homepage and the registerpage don’t really have a consistent connection.
 
 2. **What are your expectations from the datingsite?**
+
 There are a lot of datingsites and every datingsite has different functionalities. You told me that you made this website specially for sporty students, so I expected a more sporty style, so the pink color isn’t the best choice I think. I expect some basic functionalities like register and filtering. 
 
 3. **Do the functionalities meet a basic datingssite standards**
+
 I can register myself, login, filter on sports and logout. Very basic, but they work. Maybe you can add something to make these functionalities more detailed. 
 
 4. **What is still missing in the site?**
+
 Uploading a photo is a must! It’s very important that you can see how someone looks. Furthermore, you could add a like button, a chat button, a share button. 
 
 After the first usability tests, we decided to create a MOSCOW requirements list
@@ -79,53 +92,56 @@ After the first usability tests, we decided to create a MOSCOW requirements list
 
 # **Second Usability test (after adding new features)**
 
-Tom, Iris, Laura
-
 ## Person 1  
-Name: Iris  
-Age: 18  
 
-1. **What are your first impressions about the site? Does it look like a datingsite?**
+**Name: Iris**  
+**Age: 18**  
+
+**1. What are your first impressions about the site? Does it look like a datingsite?**
+
 The look and feel on the homepage looks fine and it attracts to create a new account. I can create an account and login but the look and feel on the login and register pages is missing.
 
-2. **What are your expectations from the datingsite?**
+**2. What are your expectations from the datingsite?**
+
 That I'm able to find a date on the website. Also, I would like to interact with the person I want to date. Like a chatting system where you can share photos of each other.
 
-3. **Do the functionalities meet a basic datingssite standards**
+**3. Do the functionalities meet a basic datingssite standards**
+
 Muaah, like you can create an account, login with it and also have a live search feature in it. The features that the site at the moment has, work fine but there is room for great improvement. Like creating an chat system or like system which tinder uses.
 
-4. **What is still missing in the site?**
+**4. What is still missing in the site?**
 - The chatting functionality
 - Liking/swipe functionality
 
 ## Person 2  
 
-Person 1  
-Name: Laura 
-Age: 22  
+**Name: Laura**  
+**Age: 22**  
 
-**What are your first impressions about the site? Does it look like a datingsite?**
+**1. What are your first impressions about the site? Does it look like a datingsite?**
+
 The landingpage has a very soft look and feel. Also it has a direct call to action. Almost 1 action per screen.  
 The overall styling on the website can still be improved and you can still be consistent with the buttons the page. For example the buttons, input fields. On some places the text is not very visible and this can causes irritations for your users.
 The live search feauture is something very cool and handy to have on a datingsite. Also because it looks very cool and attracts your users.
 
-**What are your expectations from the datingsite?**
+**2. What are your expectations from the datingsite?**
+
 To find the right match, and date with him/her. On this site, you can find search for person who have the same sporting interests. Also I would expect to see someone's profile and like/dislike it afterwards.
 
+**3. Do the functionalities meet a basic datingsite standards**
 
-**Do the functionalities meet a basic datingssite standards**
 - The filter functionality works fine from which you can find a date based on similar sporting interests
 - The edit functionality works also as it should be.
 - The live search is a cool feature to have. Specifically on a datingsite, where you can have thousands of users.
 
-**What is still missing in the site?**
+**4. What is still missing in the site?**
+
 - You can't see the photo you uploaded
 - Liking someone's profile is still missing
 - Being able to interact and make contact on the site with someone is still missing
 - The site does not has a consistent stylings
 
 - Besloten de volgende functionaliteiten toe te voegen: gegevens controleren bij het inloggen/aanmelden, live search om te matchen met gewenste sport interesses, je profiel kunnen beheren, een foto kunnen uploaden. Het moet meer kleurrijk, minder saai 
-
 
 
 
