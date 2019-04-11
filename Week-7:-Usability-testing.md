@@ -1,24 +1,42 @@
-* Usability test
+** First Usability test **
 - Wat is je eerste indruk? Ziet het eruit als een datingsite?
 - Wat zijn je verwachtingen van de datingsite?
 - Werken de functionaliteiten naar behoren?
 - Wat mis je?
 
 
-Persoon 1:
-Naam: Peter
-Leeftijd: 22
+Persoon 1
+** Naam: Peter **
+** Leeftijd: 22 **
 
-**-What is your first impression? Ziet het eruit als een datingsite?**
-De homepagina waarin je in kan loggen en registreren geeft wel een gevoel van een datingssite, door naar het plaatje te kijken. Het inlog pagina en registreren kan levendiger gestyled worden om meer een datingssite indruk te geven.
+**-What are your first impressions about the site?Does it look like a datingsite?**
+The homepage(landingspage) of the website has some feeling of a datingsite because of the background you have. THe login page and register page look way too sad and don't reflect a datingsite environment. 
 
-** Wat zijn je verwachtingen van de datingssite? **
-- Een passend date kunnen vinden.
-- Je interesses kunnen toevoegen aan je profiel
+** What are your expectations from the datingsite? **
+- Finding and getting a date with someone I like
+- To be able to view the interests of different people available on the datingsite
+- Basic functionlity like creating new account and editing your profile. 
 
-** Werken de functionaliteiten naar behoren **
+** Do the functionalities meet a basic datingssite standards **
+The amor site does not has the coolest style attributes but it does has some basic functionality like creating an account and logging in. Although, there are some features you could still work on like being able to ** add a photo ** to your profile and also being able to edit your profile.
 
-Na usability test:
+** What is still missing in the site? **
+- The look and feel of a datingsite.
+- Being able to chat with other users.
+- Being able to like someone on the site.
+- Editing your profile information.
+- A share button, from which you can share someone profile with a friend.
+
+
+After the usability tests, we decided to create a MOSCOW requirements list
+Must have: Editing your profile, adding a photo
+Should have: Look and feel (CSS)
+Could have: live search
+Would have: chat system, liking system
+
+
+
+
 - Besloten de volgende functionaliteiten toe te voegen: gegevens controleren bij het inloggen/aanmelden, live search om te matchen met gewenste sport interesses, je profiel kunnen beheren, een foto kunnen uploaden. Het moet meer kleurrijk, minder saai 
 
 
