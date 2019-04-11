@@ -4,6 +4,14 @@ Waarom deze repo gekozen?
 * Gebruik van ES6 met arrow functions, consistenter met code
 * 
 
+Hoofddoelen:
+* Basisfunctionaliteiten werkend krijgen (zoals inloggen, registreren, filteren)
+* Toevoegen van nieuwe functionaliteiten op basis van de usability test resultaten
+* Leren te deployen
+* Leren hoe je met een team samenwerkt op github
+* Code consistent houden
+* 
+* Het project halen:)
 
 Verbeterpunten:
 * Kritischer naar elkaars code kijken
