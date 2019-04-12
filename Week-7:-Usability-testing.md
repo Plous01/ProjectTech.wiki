@@ -172,7 +172,7 @@ When I'm on a datingsite, I want to date someone and look for his/her likes and 
 
 
 
-### Conclusion
+## Conclusion
 After the second usability test, we still got insights that would make our dating site better. However, we also got some surprising answers like the the live search feature was very much liked by all the testers. Other than we still got a lot of recommendations to improve the styling through out the website and be consistent with it. 
 Other feedback we received is about the photo uploading feature. A user can upload a feature but does not see that ever back. That is also something we can improve and add to the website. 
 
