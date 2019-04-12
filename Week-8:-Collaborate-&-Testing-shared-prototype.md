@@ -5,6 +5,7 @@ There a some reasons why we chose to work on this repository:
 * Amor already had some basic functionalities that actually worked, so we wanted to build on top of that.
 * I used ES6 with arrow functions, so the code was more consistent.
 * A good starting point to add some new features.
+* Job stories of all the team members could be easily modified.
 
 ## Main goals
 
@@ -33,6 +34,7 @@ There a some reasons why we chose to work on this repository:
 * Not every feature works perfectly (for example, the upload photo, where did the photo go?) 
 
 ## End goals:
+
 * Cleaner code
 * Better styling
 * More research about the target group + wireframes
@@ -40,6 +42,7 @@ There a some reasons why we chose to work on this repository:
 * Schema validation
 
 ## Learning moments
+
 * `NPM RUN START` did work, but not all functionalities worked.
 * We had some contact with Rijk, so we learned how to solve certain problems.
 * When we wanted to merge some functionalities into the development branch, we had a lot of conflicts. It took a lot of time to solve this.
