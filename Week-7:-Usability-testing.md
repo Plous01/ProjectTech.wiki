@@ -92,7 +92,7 @@ After the first usability tests, we decided to create a MOSCOW requirements list
 
 
 
-### Conclusion
+## Conclusion of the first usability test
 The first usability tests have been very helpful. We got feedback to improve the basic functionality of the website for example you could create an account but never edit your profile back. Also, on a dating site, people expected to upload their own photo while creating an account. There were some other couple of insights we got out from the usability tests. These are a live search functionality, chatting system and a liking based system.
 All these insights were quite helpful and these are functions we could really look at to improve the whole environment of our dating site. But because of the time we had, we decided to use the MOSCOW method to prioritize the improving functionalities.
 
@@ -172,7 +172,7 @@ When I'm on a datingsite, I want to date someone and look for his/her likes and 
 
 
 
-## Conclusion
+## Conclusion of the second usability test
 After the second usability test, we still got insights that would make our dating site better. However, we also got some surprising answers like the the live search feature was very much liked by all the testers. Other than we still got a lot of recommendations to improve the styling through out the website and be consistent with it. 
 Other feedback we received is about the photo uploading feature. A user can upload a feature but does not see that ever back. That is also something we can improve and add to the website. 
 
