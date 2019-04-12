@@ -93,6 +93,7 @@ After the first usability tests, we decided to create a MOSCOW requirements list
 
 
 ## Conclusion of the first usability test
+
 The first usability tests have been very helpful. We got feedback to improve the basic functionality of the website for example you could create an account but never edit your profile back. Also, on a dating site, people expected to upload their own photo while creating an account. There were some other couple of insights we got out from the usability tests. These are a live search functionality, chatting system and a liking based system.
 All these insights were quite helpful and these are functions we could really look at to improve the whole environment of our dating site. But because of the time we had, we decided to use the MOSCOW method to prioritize the improving functionalities.
 
@@ -116,6 +117,7 @@ That I'm able to find a date on the website. Also, I would like to interact with
 Muaah, like you can create an account, login with it and also have a live search feature in it. The features that the site at the moment has, work fine but there is room for great improvement. Like creating an chat system or like system which tinder uses.
 
 **4. What is still missing in the site?**
+
 - The chatting functionality
 - Liking/swipe functionality
 
@@ -153,10 +155,12 @@ To find the right match, and date with him/her. On this site, you can find searc
 **Age: 22**  
 
 **1. What are your first impressions about the site? Does it look like a datingsite?**  
+
 The first look of the website has a decent look and feel. But as you browse through the site, the styling does not remain consistent. Think of, the buttons being used and the colors being used.  
 Also the datingsite does not look very colorful, and also there are not a lot of colors used on the site. You would expect a datingsite to be colorful.
 
 **2. What are your expectations from the datingsite?**  
+
 When I'm on a datingsite, I want to date someone and look for his/her likes and dislikes. 
 
 
@@ -169,8 +173,6 @@ When I'm on a datingsite, I want to date someone and look for his/her likes and 
 - Consistent styling is missing
 - No chatting system 
 - No like functionality
-
-
 
 ## Conclusion of the second usability test
 After the second usability test, we still got insights that would make our dating site better. However, we also got some surprising answers like the the live search feature was very much liked by all the testers. Other than we still got a lot of recommendations to improve the styling through out the website and be consistent with it. 
